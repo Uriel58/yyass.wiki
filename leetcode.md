@@ -3,3 +3,5 @@
 [1. Two Sum](https://github.com/Uriel58/yyass/wiki/1.-Two-Sum)
 
 [2879. Display the First Three Rows](https://github.com/Uriel58/yyass/wiki/2879.-Display-the-First-Three-Rows)
+
+[977. Squares of a Sorted Array](https://github.com/Uriel58/yyass/wiki/977. Squares of a Sorted Array)
