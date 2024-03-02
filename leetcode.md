@@ -6,3 +6,5 @@
 
 [977. Squares of a Sorted Array](https://github.com/Uriel58/yyass/wiki/977.-Squares-of-a-Sorted-Array)
 
+[2. Add Two Numbers](https://github.com/Uriel58/yyass/wiki/2.-Add-Two-Numbers)
+
