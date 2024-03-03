@@ -8,3 +8,7 @@
 
 [2. Add Two Numbers](https://github.com/Uriel58/yyass/wiki/2.-Add-Two-Numbers)
 
+[13. Roman to Integer](https://github.com/Uriel58/yyass/wiki/13.-Roman-to-Integer)
+
+[53. Maximum Subarray](https://github.com/Uriel58/yyass/wiki/53.-Maximum-Subarray)
+
