@@ -12,3 +12,5 @@
 
 [53. Maximum Subarray](https://github.com/Uriel58/yyass/wiki/53.-Maximum-Subarray)
 
+[217. Contains Duplicate](https://github.com/Uriel58/yyass/wiki/217.-Contains-Duplicate)
+
