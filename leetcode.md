@@ -16,11 +16,7 @@
 
 [9. Palindrome Number](https://github.com/Uriel58/yyass/wiki/9.-Palindrome-Number)
 
-[27. Remove Element](https://github.com/Uriel58/yyass/wiki/27.-Remove-Element)
-
-
-
 [169. Majority Element](https://github.com/Uriel58/yyass/wiki/169.-Majority-Element)
 
-
+[27. Remove Element](https://github.com/Uriel58/yyass/wiki/27.-Remove-Element)
 
