@@ -14,6 +14,8 @@
 
 [217. Contains Duplicate](https://github.com/Uriel58/yyass/wiki/217.-Contains-Duplicate)
 
+[9. Palindrome Number](https://github.com/Uriel58/yyass/wiki/9.-Palindrome-Number)
+
 [169. Majority Element](https://github.com/Uriel58/yyass/wiki/169.-Majority-Element)
 
 
