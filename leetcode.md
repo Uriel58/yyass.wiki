@@ -21,3 +21,6 @@
 [27. Remove Element](https://github.com/Uriel58/yyass/wiki/27.-Remove-Element)
 
 [26. Remove Duplicates from Sorted Array](https://github.com/Uriel58/yyass/wiki/26.-Remove-Duplicates-from-Sorted-Array)
+
+[1750. Minimum Length of String After Deleting Similar Ends](https://github.com/Uriel58/yyass/wiki/1750.-Minimum-Length-of-String-After-Deleting-Similar-Ends)
+
