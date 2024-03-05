@@ -24,3 +24,4 @@
 
 [1750. Minimum Length of String After Deleting Similar Ends](https://github.com/Uriel58/yyass/wiki/1750.-Minimum-Length-of-String-After-Deleting-Similar-Ends)
 
+[21. Merge Two Sorted Lists](https://github.com/Uriel58/yyass/wiki/21.-Merge-Two-Sorted-Lists)
