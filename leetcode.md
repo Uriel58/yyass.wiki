@@ -30,3 +30,5 @@
 
 [14. Longest Common Prefix](https://github.com/Uriel58/yyass/wiki/14.-Longest-Common-Prefix)
 
+[58. Length of Last Word](https://github.com/Uriel58/yyass/wiki/58.-Length-of-Last-Word)
+
