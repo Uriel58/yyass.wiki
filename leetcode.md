@@ -27,3 +27,6 @@
 [21. Merge Two Sorted Lists](https://github.com/Uriel58/yyass/wiki/21.-Merge-Two-Sorted-Lists)
 
 [20. Valid Parentheses](https://github.com/Uriel58/yyass/wiki/20.-Valid-Parentheses)
+
+[14. Longest Common Prefix](https://github.com/Uriel58/yyass/wiki/14.-Longest-Common-Prefix)
+
