@@ -33,3 +33,5 @@
 [58. Length of Last Word](https://github.com/Uriel58/yyass/wiki/58.-Length-of-Last-Word)
 
 [94. Binary Tree Inorder Traversal](https://github.com/Uriel58/yyass/wiki/94.-Binary-Tree-Inorder-Traversal)
+
+[876. Middle of the Linked List](https://github.com/Uriel58/yyass/wiki/876.-Middle-of-the-Linked-List)
