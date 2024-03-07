@@ -35,3 +35,5 @@
 [94. Binary Tree Inorder Traversal](https://github.com/Uriel58/yyass/wiki/94.-Binary-Tree-Inorder-Traversal)
 
 [876. Middle of the Linked List](https://github.com/Uriel58/yyass/wiki/876.-Middle-of-the-Linked-List)
+
+[7. Reverse Integer](https://github.com/Uriel58/yyass/wiki/7.-Reverse-Integer)
