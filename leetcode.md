@@ -41,3 +41,7 @@
 [12. Integer to Roman](https://github.com/Uriel58/yyass/wiki/12.-Integer-to-Roman)
 
 [15. 3Sum](https://github.com/Uriel58/yyass/wiki/15.-3Sum)
+
+[18. 4Sum](https://github.com/Uriel58/yyass/wiki/18.-4Sum)
+
+[35. Search Insert Position](https://github.com/Uriel58/yyass/wiki/35.-Search-Insert-Position)
