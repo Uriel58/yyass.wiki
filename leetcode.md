@@ -47,3 +47,5 @@
 [35. Search Insert Position](https://github.com/Uriel58/yyass/wiki/35.-Search-Insert-Position)
 
 [3. Longest Substring Without Repeating Characters](https://github.com/Uriel58/yyass/wiki/3.-Longest-Substring-Without-Repeating-Characters)
+
+[6. Zigzag Conversion](https://github.com/Uriel58/yyass/wiki/6.-Zigzag-Conversion)
