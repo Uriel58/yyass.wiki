@@ -57,3 +57,7 @@
 [66. Plus One](https://github.com/Uriel58/yyass/wiki/66.-Plus-One)
 
 [67. Add Binary](https://github.com/Uriel58/yyass/wiki/67.-Add-Binary)
+
+[4. Median of Two Sorted Arrays](https://github.com/Uriel58/yyass/wiki/4.-Median-of-Two-Sorted-Arrays)
+
+[5. Longest Palindromic Substring](https://github.com/Uriel58/yyass/wiki/5.-Longest-Palindromic-Substring)
