@@ -61,3 +61,5 @@
 [4. Median of Two Sorted Arrays](https://github.com/Uriel58/yyass/wiki/4.-Median-of-Two-Sorted-Arrays)
 
 [5. Longest Palindromic Substring](https://github.com/Uriel58/yyass/wiki/5.-Longest-Palindromic-Substring)
+
+[8. String to Integer (atoi)](https://github.com/Uriel58/yyass/wiki/8.-String-to-Integer-(atoi))
