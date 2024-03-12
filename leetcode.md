@@ -63,3 +63,6 @@
 [5. Longest Palindromic Substring](https://github.com/Uriel58/yyass/wiki/5.-Longest-Palindromic-Substring)
 
 [8. String to Integer (atoi)](https://github.com/Uriel58/yyass/wiki/8.-String-to-Integer-(atoi))
+
+[1171. Remove Zero Sum Consecutive Nodes from Linked List](https://github.com/Uriel58/yyass/wiki/1171.-Remove-Zero-Sum-Consecutive-Nodes-from-Linked-List)
+
