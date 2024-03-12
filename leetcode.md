@@ -66,3 +66,4 @@
 
 [1171. Remove Zero Sum Consecutive Nodes from Linked List](https://github.com/Uriel58/yyass/wiki/1171.-Remove-Zero-Sum-Consecutive-Nodes-from-Linked-List)
 
+[70. Climbing Stairs](https://github.com/Uriel58/yyass/wiki/70.-Climbing-Stairs)
