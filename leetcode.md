@@ -72,4 +72,6 @@
 
 [2485. Find the Pivot Integer](https://github.com/Uriel58/yyass/wiki/2485.-Find-the-Pivot-Integer)
 
-[69. Sqrt(x)](
+[69. Sqrt(x)](https://github.com/Uriel58/yyass/wiki/69.-Sqrt(x))
+
+[88. Merge Sorted Array](https://github.com/Uriel58/yyass/wiki/88.-Merge-Sorted-Array)
