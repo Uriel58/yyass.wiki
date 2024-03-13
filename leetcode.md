@@ -69,3 +69,7 @@
 [70. Climbing Stairs](https://github.com/Uriel58/yyass/wiki/70.-Climbing-Stairs)
 
 [83. Remove Duplicates from Sorted List](https://github.com/Uriel58/yyass/wiki/83.-Remove-Duplicates-from-Sorted-List)
+
+[2485. Find the Pivot Integer](https://github.com/Uriel58/yyass/wiki/2485.-Find-the-Pivot-Integer)
+
+[69. Sqrt(x)](
