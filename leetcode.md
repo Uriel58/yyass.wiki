@@ -75,3 +75,5 @@
 [69. Sqrt(x)](https://github.com/Uriel58/yyass/wiki/69.-Sqrt(x))
 
 [88. Merge Sorted Array](https://github.com/Uriel58/yyass/wiki/88.-Merge-Sorted-Array)
+
+[930. Binary Subarrays With Sum](https://github.com/Uriel58/yyass/wiki/930.-Binary-Subarrays-With-Sum)
