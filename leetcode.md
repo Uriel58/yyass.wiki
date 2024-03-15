@@ -83,3 +83,6 @@
 [101. Symmetric Tree](https://github.com/Uriel58/yyass/wiki/101.-Symmetric-Tree)
 
 [238. Product of Array Except Self](https://github.com/Uriel58/yyass/wiki/238.-Product-of-Array-Except-Self)
+
+[104. Maximum Depth of Binary Tree](https://github.com/Uriel58/yyass/wiki/104.-Maximum-Depth-of-Binary-Tree)
+
