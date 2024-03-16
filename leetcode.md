@@ -89,3 +89,7 @@
 [108. Convert Sorted Array to Binary Search Tree](https://github.com/Uriel58/yyass/wiki/108.-Convert-Sorted-Array-to-Binary-Search-Tree)
 
 [525. Contiguous Array](https://github.com/Uriel58/yyass/wiki/525.-Contiguous-Array)
+
+[110. Balanced Binary Tree](https://github.com/Uriel58/yyass/wiki/110.-Balanced-Binary-Tree)
+
+[111. Minimum Depth of Binary Tree](https://github.com/Uriel58/yyass/wiki/111.-Minimum-Depth-of-Binary-Tree)
