@@ -93,3 +93,9 @@
 [110. Balanced Binary Tree](https://github.com/Uriel58/yyass/wiki/110.-Balanced-Binary-Tree)
 
 [111. Minimum Depth of Binary Tree](https://github.com/Uriel58/yyass/wiki/111.-Minimum-Depth-of-Binary-Tree)
+
+[112. Path Sum](https://github.com/Uriel58/yyass/wiki/112.-Path-Sum)
+
+[118. Pascal's Triangle](https://github.com/Uriel58/yyass/wiki/118.-Pascal's-Triangle)
+
+[119. Pascal's Triangle II](https://github.com/Uriel58/yyass/wiki/119.-Pascal's-Triangle-II)
